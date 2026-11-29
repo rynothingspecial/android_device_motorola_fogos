@@ -19,6 +19,8 @@ PRODUCT_DEVICE := fogos
 PRODUCT_MANUFACTURER := motorola
 PRODUCT_BRAND := motorola
 PRODUCT_MODEL := moto g34 5G
+# Maintainer
+PRODUCT_MAINTAINER := rynothingspecial
 
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
 
